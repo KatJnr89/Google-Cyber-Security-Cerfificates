@@ -13,6 +13,10 @@ Motivated entry-level cybersecurity professional seeking to apply hands-on skill
 - Resume (PDF): /files/Athuman Katuga_Resume.pdf
 
 ---
+## Linux Security Lab: CIA Triad Implementation | Linux VM (Bash)
+• Confidentiality: Enforced the principle of least privilege by managing user accounts, groups, and strict file permissions (chmod, chown, sudoers), and secured sensitive data using file encryption.
+• Integrity: Verified data authenticity and detected unauthorised file modifications using cryptographic hashing utilities (sha256sum, md5sum) and system log auditing.
+• Availability: Maintained system uptime and disaster recovery readiness through VM snapshots, automated backup scripts (tar/rsync), and host-based firewall rules (ufw/iptables).
 
 ## Skills
 - Technical: Vulnerability Assessment, Web App Pentesting (OWASP Top 10), Network Scanning, Basic Incident Response, Log Analysis
